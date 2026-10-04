@@ -1,0 +1,9 @@
+decoder_type: 'MWPM'
+lattice_sizes: [4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7]
+px_vals: [0.152, 0.154, 0.156, 0.158, 0.160, 0.162, 0.164, 0.166]
+pz_val: 0.01
+X_stabilizers: []
+effective_w1: 0
+effective_w2: 0
+iterations: 10000
+output_path: /project/verresen/aubreyz/logicalZs/MWPM_new/pz_1_unheralded_Z
