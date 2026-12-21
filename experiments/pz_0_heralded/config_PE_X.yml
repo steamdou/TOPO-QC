@@ -7,4 +7,4 @@ X_stabilizers: [0,1,2]
 effective_w1: 0
 effective_w2: 0
 iterations: 10000
-output_path: /project/verresen/aubreyz/logicalXs/ILP_PE_X_new/pz_0_heralded_X
+output_path: /project/verresen/aubreyz/logicalXs/ILP_PE_X_new/pz_0_heralded_X_extra_point
