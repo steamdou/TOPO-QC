@@ -1,9 +1,0 @@
-decoder_type: 'conditional'
-lattice_sizes: [4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7]
-px_vals: [0.1607, 0.1627, 0.1647, 0.1667, 0.1687, 0.1707, 0.1727, 0.1747]
-pz_val: 0.012
-X_stabilizers: []
-effective_w1: 1
-effective_w2: 1.4
-iterations: 7000
-output_path: /project/verresen/aubreyz/logicalZs/conditionalZ_new/pz_1point2_heralded_Z
