@@ -5,5 +5,5 @@ pz_val: 0.0114
 X_stabilizers: [0,1,2]
 effective_w1: 1
 effective_w2: 1.4
-iterations: 8000
+iterations: 10000
 output_path: /project/verresen/aubreyz/logicalXs/conditionalX_new/pz_1point14_heralded_X
