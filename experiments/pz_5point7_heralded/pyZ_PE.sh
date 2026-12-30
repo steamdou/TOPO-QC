@@ -23,4 +23,4 @@ export NUMEXPR_NUM_THREADS=1
 
 export TOPO_QC='/home/aubreyz/TOPO-QC'
 
-topo_qc-run $TOPO_QC/experiments/pz_3point69_heralded/config_cond_Z.yml
+topo_qc-run $TOPO_QC/experiments/pz_5point7_heralded/config_PE_Z.yml
